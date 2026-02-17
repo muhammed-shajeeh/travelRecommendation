@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Bloom</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ===================== FIXED NAVBAR ===================== -->
+    <div class="bar" id="navbar">
+        <div class="head-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" height="28px" viewBox="0 -960 960 960" width="28px" fill="#FFFFFF">
+                <path d="m397-115-99-184-184-99 71-70 145 25 102-102-317-135 84-86 385 68 124-124q23-23 57-23t57 23q23 23 23 56.5T822-709L697-584l68 384-85 85-136-317-102 102 26 144-71 71Z" />
+            </svg>
+            <h2 style="color: white;">Travel Bloom</h2>
+        </div>
+
+        <div class="nav-bar">
+            <a href="#home"    class="nav-link active">Home</a>
+            <a href="#about"   class="nav-link">About Us</a>
+            <a href="#contact" class="nav-link">Contact Us</a>
+        </div>
+
+        <!-- search only shows on home section -->
+        <div class="search-box" id="search-box">
+            <input type="text" id="search-input" placeholder="Enter a destination or keyword">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <button class="btn" onclick="searchRecommendations()">Search</button>
+            <button class="btn btn-clear" onclick="clearResults()">Clear</button>
+        </div>
+    </div>
+
+    <!-- ===================== FIXED BACKGROUND ===================== -->
+    <div class="background"></div>
+
+    <!-- ===================== FIXED SOCIAL SIDEBAR ===================== -->
+    <aside class="social-sidebar">
+        <div class="social-icons">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-youtube"></i>
+        </div>
+    </aside>
+
+    <!-- ===================== SCROLLABLE CONTENT ===================== -->
+    <div class="scroll-wrapper">
+
+        <!-- ── SECTION 1: HOME / HERO ── -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>EXPLORE<br>DREAM<br>DESTINATION</h1>
+                <p>
+                    It encourages exploration of unfamiliar territories, embracing diverse
+                    cultures and landscapes, while pursuing the desired destination that
+                    captivates the heart and ignites a sense of wonder.
+                </p>
+                <button class="book-btn">BOOK NOW</button>
+            </div>
+
+            <!-- Search Results Panel -->
+            <div class="results-panel" id="results-panel">
+                <div id="results-container"></div>
+            </div>
+        </section>
+
+        <!-- ── SECTION 2: ABOUT US ── -->
+        <section class="about" id="about">
+            <div class="about-wrapper">
+
+                <div class="about-top">
+                    <h1 class="section-title">ABOUT US</h1>
+                </div>
+
+                <div class="about-intro">
+                    <p>
+                        Welcome to <strong>Travel Bloom</strong>! We are a team of passionate individuals dedicated
+                        to providing excellent services to our customers. Our mission is to
+                        <strong>provide the best experience</strong> for people traveling to different destinations
+                        around the world.
+                    </p>
+                    <p>
+                        Our values include integrity, innovation, customer satisfaction, and teamwork.
+                        We believe in <strong>putting our customers first</strong> and
+                        <strong>working together</strong> to achieve our goals.
+                    </p>
+                    <p>Feel free to explore our website to learn more about what we offer!</p>
+                </div>
+
+                <div class="team-section">
+                    <div class="team-title">
+                        <h2>Our<br>Team</h2>
+                    </div>
+                    <div class="team-grid">
+                        <div class="team-card">
+                            <div class="avatar"><i class="fa fa-user"></i></div>
+                            <h3>John Doe</h3>
+                            <p>John is responsible for the overall vision and strategic direction of the company.</p>
+                            <span class="role-badge">CEO</span>
+                        </div>
+                        <div class="team-card">
+                            <div class="avatar"><i class="fa fa-user"></i></div>
+                            <h3>Celina Thomas</h3>
+                            <p>Celina is responsible for managing team operations and client relationships.</p>
+                            <span class="role-badge">Team Lead</span>
+                        </div>
+                        <div class="team-card">
+                            <div class="avatar"><i class="fa fa-user"></i></div>
+                            <h3>Mike Tysen</h3>
+                            <p>Mike is responsible for ensuring timely and quality delivery of all projects.</p>
+                            <span class="role-badge">Delivery Head</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ── SECTION 3: CONTACT US ── -->
+        <section class="contact" id="contact">
+            <div class="contact-wrapper">
+
+                <div class="contact-left">
+                    <h1 class="section-title">CONTACT US</h1>
+                    <p class="contact-sub">Get in touch</p>
+                </div>
+
+                <div class="contact-form">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" id="c-name" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" id="c-email" placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea id="c-message" rows="5" placeholder="Your message"></textarea>
+                    </div>
+                    <button class="submit-btn" id="submit-btn" onclick="submitForm()">Submit</button>
+                </div>
+
+            </div>
+        </section>
+
+    </div><!-- end scroll-wrapper -->
+
+    <script src="travel_recommendation.js"></script>
+</body>
+</html>
